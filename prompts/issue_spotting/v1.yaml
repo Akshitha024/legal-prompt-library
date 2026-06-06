@@ -1,0 +1,7 @@
+task: issue_spotting
+version: v1
+variables: [fact_pattern]
+notes: "Baseline."
+template: |
+  List the legal issues raised by the following fact pattern, one per line:
+  {{ fact_pattern }}

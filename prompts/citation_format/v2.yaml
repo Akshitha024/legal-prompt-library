@@ -1,0 +1,15 @@
+task: citation_format
+version: v2
+variables: [raw_citation]
+notes: "Adds a Bluebook example and a 'reporter abbreviation' nudge."
+template: |
+  Convert the citation below to standard Bluebook form. Use the canonical
+  reporter abbreviation (U.S., F.3d, S. Ct., F. Supp. 2d, etc.) and include
+  the year in parentheses.
+
+  Example:
+    Input:  Brown v. Board of Education, 347 US 483
+    Output: Brown v. Board of Education, 347 U.S. 483 (1954)
+
+  Input: {{ raw_citation }}
+  Output:

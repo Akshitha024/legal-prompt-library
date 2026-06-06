@@ -1,0 +1,7 @@
+task: holding_summary
+version: v1
+variables: [opinion_text]
+notes: "Baseline. One-sentence summary."
+template: |
+  Summarize the holding of the following opinion in one sentence:
+  {{ opinion_text }}

@@ -1,0 +1,7 @@
+task: case_brief
+version: v1
+variables: [opinion_text]
+notes: "Baseline."
+template: |
+  Write a brief of the opinion below: facts, issue, holding, reasoning.
+  {{ opinion_text }}

@@ -1,0 +1,8 @@
+task: statute_interpretation
+version: v1
+variables: [statute_text, scenario]
+notes: "Baseline."
+template: |
+  Statute: {{ statute_text }}
+  Scenario: {{ scenario }}
+  Question: Does the statute apply? Answer Yes or No.

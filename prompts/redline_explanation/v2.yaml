@@ -1,0 +1,10 @@
+task: redline_explanation
+version: v2
+variables: [original, redlined]
+notes: "Adds a 'risk' line."
+template: |
+  Original: {{ original }}
+  Redlined: {{ redlined }}
+
+  In one paragraph, explain (a) the substantive change, (b) the party it
+  favors, and (c) the residual risk.

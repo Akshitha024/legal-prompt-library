@@ -1,0 +1,14 @@
+task: contract_qa
+version: v2
+variables: [contract_text, question]
+notes: "Adds 'cite the clause' constraint."
+template: |
+  Read the contract below and answer the question. Quote the exact clause
+  text that supports your answer. If the contract does not address the
+  question, answer "NOT_ADDRESSED".
+
+  Contract:
+  {{ contract_text }}
+
+  Question: {{ question }}
+  Answer:

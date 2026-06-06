@@ -1,0 +1,8 @@
+task: redline_explanation
+version: v1
+variables: [original, redlined]
+notes: "Baseline."
+template: |
+  Original: {{ original }}
+  Redlined: {{ redlined }}
+  Explain what changed and why it matters.

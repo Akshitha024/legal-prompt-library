@@ -1,0 +1,14 @@
+task: case_brief
+version: v2
+variables: [opinion_text]
+notes: "Adds explicit field labels."
+template: |
+  Brief the opinion below using exactly these four labeled lines:
+
+  Facts: ...
+  Issue: ...
+  Holding: ...
+  Reasoning: ...
+
+  Opinion:
+  {{ opinion_text }}

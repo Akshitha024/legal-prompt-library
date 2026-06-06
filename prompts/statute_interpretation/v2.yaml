@@ -1,0 +1,11 @@
+task: statute_interpretation
+version: v2
+variables: [statute_text, scenario]
+notes: "Adds a brief chain-of-thought instruction before the Yes/No."
+template: |
+  Statute: {{ statute_text }}
+  Scenario: {{ scenario }}
+
+  First, identify the operative elements of the statute. Then check whether
+  the scenario satisfies each element. Conclude with a single Yes or No on a
+  separate final line, with no other text on that line.

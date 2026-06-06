@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: legal-prompt-library
+message: "Versioned legal prompts plus a test-driven CI harness for prompt regression detection."
+authors:
+  - family-names: "Lingampally"
+    given-names: "Akshitha Reddy"
+date-released: "2023-11-04"
+version: "0.2.0"
+license: "MIT"
+url: "https://github.com/Akshitha024/legal-prompt-library"
+keywords:
+  - "prompt-engineering"
+  - "legal-tech"
+  - "regression-testing"

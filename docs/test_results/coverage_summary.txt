@@ -1,0 +1,25 @@
+..............                                                           [100%]
+================================ tests coverage ================================
+_______________ coverage: platform darwin, python 3.13.3-final-0 _______________
+
+Name                            Stmts   Miss  Cover
+---------------------------------------------------
+src/lpl/__init__.py                 1      0   100%
+src/lpl/cli/__init__.py             0      0   100%
+src/lpl/cli/main.py                24     24     0%
+src/lpl/evals/__init__.py           0      0   100%
+src/lpl/evals/aggregate.py         32      1    97%
+src/lpl/harness/__init__.py         0      0   100%
+src/lpl/harness/runner.py          27      0   100%
+src/lpl/prompts/__init__.py         0      0   100%
+src/lpl/providers/__init__.py       0      0   100%
+src/lpl/providers/mock.py          20      0   100%
+src/lpl/registry/__init__.py        0      0   100%
+src/lpl/registry/loader.py         21      0   100%
+src/lpl/runner.py                  40      0   100%
+src/lpl/types.py                   33      0   100%
+src/lpl/viz/__init__.py             0      0   100%
+src/lpl/viz/charts.py              86      0   100%
+---------------------------------------------------
+TOTAL                             284     25    91%
+14 passed in 1.10s

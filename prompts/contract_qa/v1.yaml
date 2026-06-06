@@ -1,0 +1,10 @@
+task: contract_qa
+version: v1
+variables: [contract_text, question]
+notes: "Baseline."
+template: |
+  Contract:
+  {{ contract_text }}
+
+  Question: {{ question }}
+  Answer:

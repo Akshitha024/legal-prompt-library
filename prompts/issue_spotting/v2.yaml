@@ -1,0 +1,11 @@
+task: issue_spotting
+version: v2
+variables: [fact_pattern]
+notes: "Adds a doctrinal-area tag in front of each issue."
+template: |
+  Read the fact pattern below. List each legal issue on its own line, in
+  the format "[area] issue", where area is one of {contract, tort, criminal,
+  constitutional, civilprocedure, evidence, ip, tax}.
+
+  Fact pattern:
+  {{ fact_pattern }}

@@ -1,0 +1,7 @@
+task: citation_format
+version: v1
+variables: [raw_citation]
+notes: "Baseline. No few-shot."
+template: |
+  Format the following case citation in standard Bluebook form:
+  {{ raw_citation }}

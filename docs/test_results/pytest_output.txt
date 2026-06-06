@@ -1,0 +1,25 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.13.3, pytest-9.0.3, pluggy-1.6.0 -- /Users/mani/Projects/akshitha-portfolio/projects/legal-prompt-library/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /Users/mani/Projects/akshitha-portfolio/projects/legal-prompt-library
+configfile: pyproject.toml
+testpaths: tests
+plugins: cov-7.1.0
+collecting ... collected 14 items
+
+tests/test_aggregate.py::test_summarize_buckets_by_task_and_version PASSED [  7%]
+tests/test_aggregate.py::test_detect_regressions_flags_drop PASSED       [ 14%]
+tests/test_aggregate.py::test_detect_regressions_ignores_below_threshold PASSED [ 21%]
+tests/test_harness.py::test_render_substitutes_variables PASSED          [ 28%]
+tests/test_harness.py::test_grade_exact PASSED                           [ 35%]
+tests/test_harness.py::test_grade_unknown_rubric_raises PASSED           [ 42%]
+tests/test_harness.py::test_run_version_filters_by_task PASSED           [ 50%]
+tests/test_harness.py::test_mock_wrong_completes_to_regression_marker PASSED [ 57%]
+tests/test_loader.py::test_load_all_prompts PASSED                       [ 64%]
+tests/test_loader.py::test_each_task_has_at_least_two_versions PASSED    [ 71%]
+tests/test_loader.py::test_load_eval_cases_returns_all PASSED            [ 78%]
+tests/test_loader.py::test_every_task_has_at_least_one_case PASSED       [ 85%]
+tests/test_runner.py::test_end_to_end PASSED                             [ 92%]
+tests/test_runner.py::test_simulate_regression_flags_v2 PASSED           [100%]
+
+============================== 14 passed in 0.73s ==============================

@@ -1,0 +1,10 @@
+task: clause_extraction
+version: v1
+variables: [contract_text, clause_type]
+notes: "Baseline. Single-shot extraction with no examples."
+template: |
+  Extract the {{ clause_type }} clause from the following contract.
+  Return only the clause text, with no commentary.
+
+  Contract:
+  {{ contract_text }}

@@ -1,0 +1,119 @@
+- case_id: ce-001
+  task: clause_extraction
+  inputs:
+    contract_text: "This Agreement shall be governed by the laws of Delaware."
+    clause_type: governing_law
+  expected: "This Agreement shall be governed by the laws of Delaware."
+  rubric: exact
+
+- case_id: ce-002
+  task: clause_extraction
+  inputs:
+    contract_text: "Any dispute shall be resolved by arbitration in New York."
+    clause_type: dispute_resolution
+  expected: "Any dispute shall be resolved by arbitration in New York."
+  rubric: exact
+
+- case_id: cf-001
+  task: citation_format
+  inputs:
+    raw_citation: "Brown v Board, 347 US 483"
+  expected: "Brown v. Board of Education, 347 U.S. 483 (1954)"
+  rubric: substring
+
+- case_id: cf-002
+  task: citation_format
+  inputs:
+    raw_citation: "Marbury v Madison, 5 US 137"
+  expected: "Marbury v. Madison, 5 U.S. 137 (1803)"
+  rubric: substring
+
+- case_id: hs-001
+  task: holding_summary
+  inputs:
+    opinion_text: "We hold that segregated schools are inherently unequal."
+  expected: "The court held that segregated schools are inherently unequal."
+  rubric: substring
+
+- case_id: hs-002
+  task: holding_summary
+  inputs:
+    opinion_text: "We conclude that the warrantless search violated the Fourth Amendment."
+  expected: "The court held that the warrantless search violated the Fourth Amendment."
+  rubric: substring
+
+- case_id: si-001
+  task: statute_interpretation
+  inputs:
+    statute_text: "No person shall drive in excess of 65 mph on the freeway."
+    scenario: "A driver was clocked at 80 mph on the freeway."
+  expected: "Yes"
+  rubric: substring
+
+- case_id: si-002
+  task: statute_interpretation
+  inputs:
+    statute_text: "Tax-exempt status requires that the entity operate exclusively for charitable purposes."
+    scenario: "The entity operates a commercial bookstore for profit."
+  expected: "No"
+  rubric: substring
+
+- case_id: is-001
+  task: issue_spotting
+  inputs:
+    fact_pattern: "A driver ran a red light and hit a pedestrian, who sued for medical bills."
+  expected: "tort"
+  rubric: substring
+
+- case_id: is-002
+  task: issue_spotting
+  inputs:
+    fact_pattern: "The seller refused to ship goods after receiving payment."
+  expected: "contract"
+  rubric: substring
+
+- case_id: re-001
+  task: redline_explanation
+  inputs:
+    original: "Payment due within 30 days."
+    redlined: "Payment due within 60 days."
+  expected: "extends the payment deadline"
+  rubric: substring
+
+- case_id: re-002
+  task: redline_explanation
+  inputs:
+    original: "Either party may terminate on 14 days notice."
+    redlined: "Either party may terminate on 30 days notice."
+  expected: "extends the termination notice period"
+  rubric: substring
+
+- case_id: cq-001
+  task: contract_qa
+  inputs:
+    contract_text: "Governing law: California."
+    question: "Which state's law governs?"
+  expected: "California"
+  rubric: substring
+
+- case_id: cq-002
+  task: contract_qa
+  inputs:
+    contract_text: "Term: 3 years from the Effective Date."
+    question: "How long is the contract term?"
+  expected: "3 years"
+  rubric: substring
+
+- case_id: cb-001
+  task: case_brief
+  inputs:
+    opinion_text: "Facts: a tenant withheld rent. Issue: was the withholding lawful? Holding: yes, due to habitability breach. Reasoning: the implied warranty was violated."
+  expected: "implied warranty"
+  rubric: substring
+
+- case_id: cb-002
+  task: case_brief
+  inputs:
+    opinion_text: "Facts: a defendant was searched without a warrant. Issue: Fourth Amendment violation? Holding: yes. Reasoning: no exigent circumstances."
+  expected: "no exigent circumstances"
+  rubric: substring

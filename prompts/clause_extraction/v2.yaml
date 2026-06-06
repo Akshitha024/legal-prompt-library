@@ -1,0 +1,16 @@
+task: clause_extraction
+version: v2
+variables: [contract_text, clause_type]
+notes: "Adds a one-shot example and a 'return null if absent' guard."
+template: |
+  You are a contracts paralegal. Extract the {{ clause_type }} clause from
+  the contract below. Return the clause text verbatim. If the clause is not
+  present, return the literal string "NOT_PRESENT".
+
+  Example:
+  Contract excerpt: "This Agreement shall be governed by Delaware law."
+  Clause type: governing_law
+  Output: This Agreement shall be governed by Delaware law.
+
+  Contract:
+  {{ contract_text }}

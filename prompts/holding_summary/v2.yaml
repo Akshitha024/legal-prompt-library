@@ -1,0 +1,14 @@
+task: holding_summary
+version: v2
+variables: [opinion_text]
+notes: "Adds an output-format constraint and an example."
+template: |
+  Write the holding of the opinion below in one sentence. Start the sentence
+  with "The court held that".
+
+  Example:
+    Opinion: "We conclude that the warrantless search violated the Fourth Amendment."
+    Output: The court held that the warrantless search violated the Fourth Amendment.
+
+  Opinion: {{ opinion_text }}
+  Output:
