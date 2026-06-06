@@ -34,10 +34,10 @@ PromptSource [Sanh et al. 2022] established the YAML-per-prompt format we mirror
 
 ```mermaid
 flowchart LR
-  A[prompts/<task>/<version>.yaml] --> B[Jinja2 render]
-  C[evals/cases.yaml]              --> B
-  B --> D[Provider\n(mock | anthropic | openai)]
-  D --> E[Rubric grader\n(exact | substring)]
+  A["prompts/<task>/<version>.yaml"] --> B[Jinja2 render]
+  C["evals/cases.yaml"]              --> B
+  B --> D["Provider\n(mock | anthropic | openai)"]
+  D --> E["Rubric grader\n(exact | substring)"]
   E --> F[Per-version summary]
   F --> G[Regression detector]
   F & G --> H[5 chart families + summary.json]

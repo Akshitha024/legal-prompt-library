@@ -27,12 +27,12 @@ Prompts are program logic. They drift, they regress, they get "improved" in ways
 
 ```mermaid
 flowchart LR
-  A[prompts/<task>/<version>.yaml] --> B[Jinja2 render]
-  C[evals/cases.yaml]              --> B
-  B --> D[Provider\n(mock | anthropic | openai)]
-  D --> E[Rubric grader\n(exact | substring)]
+  A["prompts/<task>/<version>.yaml"] --> B[Jinja2 render]
+  C["evals/cases.yaml"]              --> B
+  B --> D["Provider\n(mock | anthropic | openai)"]
+  D --> E["Rubric grader\n(exact | substring)"]
   E --> F[Per-version summary]
-  F --> G[Regression detector\n(curr vs prev pass-rate)]
+  F --> G["Regression detector\n(curr vs prev pass-rate)"]
   F & G --> H[5 chart families + summary.json]
 ```
 
